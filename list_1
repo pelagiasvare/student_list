@@ -1,0 +1,9 @@
+students = ["cecila","Brenda","Pelagia","Sambulo","Bandile","Fadzai","Musa","Simphiwe","Clayton","Mehluli","Gia","Pela","Svare","Michelle","Lezuru","Nashie","Denzel","Harley","Rihnna","Rza",]
+name = input("what is your name?")
+if name in students:
+    print("You are number " + str(students.index(name)+1) + "on the list")
+else:
+    print("Name not found .")
+
+
+    
